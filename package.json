@@ -1,0 +1,12 @@
+{
+  "name": "registro-civil-mascotas",
+  "version": "1.0.0",
+  "description": "API y Cliente para ministerio de las mascotas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

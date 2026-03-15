@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ministerio de las Mascotas</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Registro Civil de Mascotas</h1>
+
+    <div id="divError" class="error"></div>
+
+    <div class="caja">
+        <h2>Ingresar nueva mascota</h2>
+        <input type="text" id="inputNombre" placeholder="Nombre de la mascota">
+        <input type="text" id="inputRut" placeholder="RUT del dueño">
+        <br><br>
+        <button onclick="agregarMascota()">Guardar Mascota</button>
+    </div>
+
+    <div class="caja">
+        <h2>Manejo de Mascotas</h2>
+        
+        <input type="text" id="busqueda" placeholder="Escriba algo aquí...">
+        <br><br>
+
+        <button onclick="buscarPorNombre()">Buscar por Nombre</button>
+        <button onclick="eliminarPorNombre()">Eliminar por Nombre</button>
+        <br><br>
+        <button onclick="buscarPorRut()">Buscar por RUT</button>
+        <button onclick="eliminarPorRut()">Eliminar por RUT</button>
+        <br><br>
+        <button onclick="obtenerTodas()">Ver Todas Las Mascotas</button>
+    </div>
+
+    <div class="caja">
+        <h2>Lista de resultados:</h2>
+        <ul id="listaMascotas"></ul>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
